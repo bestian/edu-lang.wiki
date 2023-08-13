@@ -14,7 +14,7 @@ Welcome to the edu-lang wiki!
 
 
 2. 水中與水底
-1. 小階梯
+
 > 元語言剖析器 md => JSON
 > 編輯器到元語言轉換器 (titile:String, intros:[String], texts:[String], urls:[String], tips:[String]) => md
 
