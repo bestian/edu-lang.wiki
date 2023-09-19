@@ -4,11 +4,12 @@ Welcome to the edu-lang wiki!
 
 1. 無後端小階梯編輯 + 分享介面
 
+*  開發中：[hackstep](https://github.com/3dw/hackstep)
 *  需要UI設計
 *  需要編輯功能
-*  1.3 編輯的同步時，網頁上的url，hash(#)後面要會跟著改變 
+*  1.3 編輯的同步時，網頁上的url，hash(#)後面要會跟著改變    =>   done
 *  1.4 要有切換預覽(preview)的功能
-*  1.5 要有複製連結(copy link)的按鈕
+*  1.5 要有複製連結(copy link)的按鈕                     =>   done
 *  1.6 另一位用戶，必須要能夠從link，進入完全相同的編輯和預覽狀態。
 *  1.7 功能性可以參考[hackmd](https://hackmd.io/)， 但不能有任何後端。
 *  1.8 功能性可以參考[開發者冒險](http://www.dungeonsanddevelopers.com/)， 但必須支援https。
